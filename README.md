@@ -15,21 +15,9 @@ dao (veritabanı işlemleri)
 controller (JavaFX logic)
 view (FXML ekranları)
 
-Proje Yapısı: 
-src/
- └─ main/
-      ├─ java/com.erp/
-      │       ├─ controller/
-      │       ├─ dao/
-      │       ├─ model/
-      │       └─ util/DBConnection.java
-      └─ resources/fxml/
-
 Gereksinimler:
 Java 17+
 JavaFX 17+
 MySQL Server 8.0+
 IntelliJ IDEA (önerilir)
-MySQL Server 8.0+
 
-IntelliJ IDEA (önerilir)
