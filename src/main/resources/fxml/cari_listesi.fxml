@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.erp.CariListesiController"
+            prefWidth="850" prefHeight="450">
+
+    <!-- Cari Ekle Butonu -->
+    <Button text="Cari Ekle"
+            layoutX="20" layoutY="20"
+            prefWidth="100"
+            onAction="#btnCariEkle"/>
+
+    <!-- Tablo -->
+    <TableView layoutX="20" layoutY="60"
+               prefWidth="800" prefHeight="380"
+               fx:id="tblCari"
+               onMouseClicked="#rowDoubleClick">
+        <columns>
+            <TableColumn text="ID" prefWidth="80" fx:id="colId"/>
+            <TableColumn text="Ad Soyad" prefWidth="200" fx:id="colAdSoyad"/>
+            <TableColumn text="Telefon" prefWidth="150" fx:id="colTelefon"/>
+            <TableColumn text="Bakiye" prefWidth="120" fx:id="colBakiye"/>
+            <TableColumn text="Son İşlem" prefWidth="200" fx:id="colSonIslem"/>
+        </columns>
+    </TableView>
+
+</AnchorPane>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.erp.CariDetayController"
+            prefWidth="700" prefHeight="800">
+
+    <children>
+
+        <Label layoutX="20" layoutY="20" text="Cari Detay" style="-fx-font-size: 18; -fx-font-weight: bold;" />
+
+        <Label layoutX="20" layoutY="70" text="Ad Soyad:" />
+        <Label layoutX="120" layoutY="70" fx:id="lblAdSoyad" />
+
+        <Label layoutX="20" layoutY="110" text="Telefon:" />
+        <Label layoutX="120" layoutY="110" fx:id="lblTelefon" />
+
+        <Label layoutX="20" layoutY="150" text="Bakiye:" />
+        <Label layoutX="120" layoutY="150" fx:id="lblBakiye" />
+
+        <Label layoutX="20" layoutY="190" text="Son İşlem:" />
+        <Label layoutX="120" layoutY="190" fx:id="lblSonIslem" />
+
+        <Button layoutX="120" layoutY="240" text="Kapat" onAction="#kapat" />
+        <Button layoutX="550" layoutY="20" text="Yeni Fatura" onAction="#yeniFaturaAc"/>
+
+        <!-- Bakiye Grafiği -->
+        <LineChart fx:id="balanceChart" layoutY="250" prefHeight="200" prefWidth="600">
+            <xAxis>
+                <CategoryAxis label="Tarih"/>
+            </xAxis>
+            <yAxis>
+                <NumberAxis label="Bakiye"/>
+            </yAxis>
+        </LineChart>
+
+        <!-- Transaction Tablosu -->
+        <TableView fx:id="transactionTable" layoutY="300" prefWidth="600">
+            <columns>
+                <TableColumn fx:id="colType" text="Tür" prefWidth="100"/>
+                <TableColumn fx:id="colAmount" text="Tutar" prefWidth="100"/>
+                <TableColumn fx:id="colDescription" text="Açıklama" prefWidth="200"/>
+                <TableColumn fx:id="colDate" text="Tarih" prefWidth="200"/>
+            </columns>
+        </TableView>
+
+        <!-- TAKSİT TABLOSU  -->
+        <TableView fx:id="tblTaksitler" layoutY="520" prefWidth="650" prefHeight="200">
+            <columns>
+                <TableColumn fx:id="colFaturaNo" text="Fatura No" prefWidth="80"/>
+                <TableColumn fx:id="colTaksitNo" text="Taksit No" prefWidth="80"/>
+                <TableColumn fx:id="colTutar" text="Tutar" prefWidth="80"/>
+                <TableColumn fx:id="colSonTarih" text="Son Tarih" prefWidth="120"/>
+                <TableColumn fx:id="colDurum" text="Durum" prefWidth="120"/>
+                <TableColumn fx:id="colOde" text="Öde" prefWidth="120"/>
+            </columns>
+        </TableView>
+
+    </children>
+</AnchorPane>

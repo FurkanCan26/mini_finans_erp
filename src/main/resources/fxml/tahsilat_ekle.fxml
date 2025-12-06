@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.erp.TahsilatController"
+            prefWidth="800" prefHeight="500">
+
+    <children>
+
+        <Label layoutX="40" layoutY="30" text="Tahsilat Ekle"
+               style="-fx-font-size: 24; -fx-font-weight: bold;" />
+
+        <Label layoutX="40" layoutY="100" text="Cari Seç:" />
+        <ComboBox fx:id="cmbCari" layoutX="160" layoutY="95" prefWidth="300" />
+
+        <Label layoutX="40" layoutY="150" text="Tutar:" />
+        <TextField fx:id="txtTutar" layoutX="160" layoutY="145" prefWidth="200" />
+
+        <Label layoutX="40" layoutY="200" text="Açıklama:" />
+        <TextField fx:id="txtAciklama" layoutX="160" layoutY="195" prefWidth="400" />
+
+        <Button text="Kaydet"
+                onAction="#btnKaydetClicked"
+                layoutX="160" layoutY="260"
+                prefWidth="120"
+                style="-fx-background-color: #00A86B; -fx-text-fill: white;" />
+
+        <Label fx:id="lblDurum" layoutX="160" layoutY="320"
+               style="-fx-text-fill: red; -fx-font-weight: bold;" />
+
+    </children>
+
+</AnchorPane>

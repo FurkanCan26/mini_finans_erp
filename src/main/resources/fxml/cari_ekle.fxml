@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.erp.CariEkleController"
+            prefWidth="350" prefHeight="250">
+
+    <children>
+        <Label text="Yeni Cari Ekle"
+               layoutX="20" layoutY="20"
+               style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+
+        <Label text="Ad Soyad:" layoutX="20" layoutY="70"/>
+        <TextField fx:id="txtAdSoyad" layoutX="120" layoutY="65" prefWidth="200"/>
+
+        <Label text="Telefon:" layoutX="20" layoutY="110"/>
+        <TextField fx:id="txtTelefon" layoutX="120" layoutY="105" prefWidth="200"/>
+
+        <Button text="Kaydet"
+                layoutX="120" layoutY="160"
+                onAction="#kaydetClicked"
+                prefWidth="100"/>
+
+        <Button text="İptal"
+                layoutX="230" layoutY="160"
+                onAction="#iptalClicked"
+                prefWidth="80"/>
+    </children>
+
+</AnchorPane>

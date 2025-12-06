@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefWidth="400" prefHeight="300"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.erp.LoginController">
+
+    <children>
+        <VBox alignment="CENTER" spacing="10" layoutX="100" layoutY="50">
+            <Label text="Mini Finans ERP" style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+
+            <TextField fx:id="usernameField" promptText="Kullanıcı Adı" prefWidth="200" />
+            <PasswordField fx:id="passwordField" promptText="Şifre" prefWidth="200" />
+
+            <Button text="Giriş Yap" prefWidth="200" onAction="#login" />
+
+            <Label fx:id="errorLabel" textFill="red" />
+        </VBox>
+    </children>
+
+</AnchorPane>
